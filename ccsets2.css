@@ -1,0 +1,217 @@
+header{
+    background-color: #c8a35b;
+    width: 1920px;
+    height: 45px;
+    display: flex;
+    justify-content: space-around;
+}
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #2F343A;
+}
+header p{
+    font-family: roboto;
+    color: #ffff;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 100%;
+    margin-top: 18px;
+}
+nav {
+    background-color: #2F343A;
+    width: 1920px;
+    height: 100px;
+    display: inline-block;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+
+}
+.logo{
+    display: flex;
+    justify-content: space-between;
+    padding-right:50 ;
+    color: white;
+}
+.logo img{
+width: 50px;
+height: 50px;
+padding-top: 15px;
+    
+}
+.logo h1{
+padding-right: 500px;
+}
+.ww {    
+    background-color: #2F343ABF ;
+    background-image: url("ets.jpg");
+    width: 1920px;
+    height: 680px;
+    background-size: cover;
+    color:white;
+    position:relative;
+}
+.logo a{
+    padding-top: 25px;
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: bold;
+    margin-right: 5px;
+}
+main{
+    margin: 0;    
+}
+.ww h1,
+.ww p{
+display: grid;
+place-items: center;
+
+}
+.ww h1 {
+
+    font-size: 50px;
+}
+.vvvv{
+    border: 1px solid #C8A35F ;
+    margin-top: 270px;
+    margin-left: 550px;
+    position: absolute;    
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 15px;
+
+ }
+#ljljljlj img{
+    width: 445;
+    height: 266;
+
+
+
+}
+#ljljljlj h1{
+ font-size: 40px;
+
+} 
+#ljljljlj{
+padding-top:100px ;
+padding-bottom: 100px;
+background-color: #393f47;
+}
+
+#ljljljlj{
+    display: flex;
+    justify-content: space-around;
+}
+.tytytyty{
+    color: white;
+}
+.tytytyty button{
+    border: none;
+    background-color: #C8A35F;
+    width: 220px;
+    height: 55px;
+    color: white;
+    font-size: 16px;
+    margin-top: 150px;
+    cursor: pointer;
+    box-shadow: 10px 10px 3px rgba(0, 0, 0, 0.1);
+
+}
+.mnmn button{
+    border: none;
+    background-color: transparent;
+    width: 220px;
+    height: 55px;
+    color: #c8a35b;
+    font-size: 16px;
+    cursor: pointer;
+
+}
+#uslugi{
+width: 1920px;
+height: 504px;
+display: flex;
+justify-content: space-around;
+background-color: #2f343a;
+}
+.but button{
+    border: none;
+    background-color: #393f47;
+    width: 220px;
+    height: 100px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: transform 0.7s ease,background-color 0.7s;
+}
+.but{
+    margin-top: 200px;
+}
+.but img{
+    height: 30px;
+    width: 30px;
+}
+.but button:hover{
+    transform: translateY(-20px);
+    background-color: #c8a35b;
+}
+.about-company{
+margin-right: 100px;
+}
+.information button{
+    height: 180px;
+    width: 220px;
+    padding: 0;
+    margin: 0;
+    border: none;
+}
+.information img{
+    height: 180px;
+    width: 220px;
+}
+#information{
+    height: 300px;
+    display: flex;
+    justify-content: space-around;
+    color: white;
+}
+.information h2{
+    font-size: 18px;
+}
+.information h1{
+    font-size: 45px;
+}
+.information p{
+    margin-bottom:10px;
+}
+.information{
+    display:grid ;
+    grid-template-columns:repeat(3,220px) ;
+    gap:10px ;
+}
+#maps{
+    height:500px;
+}
+#maps iframe{
+    margin-top: 200px;
+}
+footer{
+    display: flex;
+    justify-content: space-around;
+    background-color: #c8a35b;
+}
+footer img{
+    width: 39px;
+    height: 46px;
+    margin-top: 43px;
+}
+footer p{
+    margin-top: 35px;
+}
+header a{
+    padding: 20px;
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: bold;
+} 
